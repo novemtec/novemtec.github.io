@@ -1,0 +1,135 @@
+:root {
+    --color-bossanova: #443266;
+    --color-periwinkle: #C3C3E5;
+    --color-titan: #F1F0FF;
+    --color-violet: #8C489F;
+    --color-texto: black;
+
+}
+
+
+* {}
+
+body {}
+
+h1 {}
+
+img {
+    border: 3px solid black;
+        margin-top: 10px;
+        margin-bottom: 7px;
+
+
+}
+
+ul {}
+
+li {}
+
+p {}
+
+
+
+#header {
+    background-color: var(--color-periwinkle);
+    text-align: center;
+    border-bottom: 5px solid black;
+    align-items: flex-end;
+}
+
+
+
+#content {}
+
+
+
+#text {
+    text-indent: 40px;
+    margin-right: 60px;
+    margin-left: 60px;
+    max-height: 90%;
+
+}
+
+#text p {
+    /* Comentar... */
+    background-color: var(--color-periwinkle);
+    border: 3px dashed black;
+    padding: 10px;
+    margin: 3px;
+    box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.767);
+}
+
+#text p:first-child {
+    background-image: url(../images/fondoParrafo.png);
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+}
+
+#text p:last-child {
+    background-color: var(--color-periwinkle);
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+
+
+}
+
+#menu {
+    text-align: center;
+    text-decoration: none;
+}
+
+#menu a {
+    color: var(--color-bossanova);
+    text-decoration: none;
+
+}
+
+
+#menu li {
+    display: inline-block;
+    border-left: 5px solid red;
+    padding-left: 5px;
+    color: var(--color-bossanova);
+
+}
+
+#menu li a:hover {
+    text-decoration: underline red;
+}
+
+#footer {
+    border-top: 5px solid black;
+    background-color: var(--color-bossanova);
+    text-align: center;
+    color: white;
+
+}
+
+#footer a {
+    text-decoration: none;
+    color: white;
+}
+
+#footer a:hover {}
+
+#image {
+    margin-right: 60px;
+    text-align: right;
+
+
+}
+
+@media all and (max-width: 500px) {
+    img {
+        width: 90%;
+        border: 3px solid red;
+
+        height: auto;
+        display: block;
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+}
