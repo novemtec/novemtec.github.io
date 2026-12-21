@@ -9,7 +9,7 @@
             background-color: #f4f6f8;
             color: #1f2937;
             padding: 32px 16px;
-            background-image: "url(../images/Back_1920.jpg)";
+            background-image: url("../images/Back_1920.jpg");
             min-height: 100dvh;
         }
 
