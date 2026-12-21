@@ -133,3 +133,18 @@ p {}
         transform: translate(-50%, -50%);
     }
 }
+
+        .btn-volver {
+            display: inline-block;
+            background-color: #5c5966;
+            color: #ffffff;
+            border: 1px solid #3a3742;
+            border-radius: 6px;
+            padding: 6px 14px;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 0.9rem;
+            text-decoration: none;
+            cursor: pointer;
+}
+
+
